@@ -1,0 +1,13 @@
+[package]
+name = "mrtworld"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mrtengine = { path = "../mrtengine" }
+
+tracing = { version = "0.1", default-features = false, features = ["log"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = { version = "0.2" }
+
+image = { version = "0.25" }

@@ -1,0 +1,1083 @@
+2025-11-03T22:51:40.654882Z  INFO mrtengine: Creating window
+2025-11-03T22:51:40.656004Z  INFO mrtengine::system::register: Building Renderer
+2025-11-03T22:51:40.664636Z  WARN wgpu_hal::vulkan::instance: Unable to find extension: VK_EXT_physical_device_drm
+2025-11-03T22:51:40.664890Z  WARN wgpu_hal::vulkan::instance: InstanceFlags::VALIDATION requested, but unable to find layer: VK_LAYER_KHRONOS_validation
+2025-11-03T22:51:40.664926Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	No valid vk_loader_settings.json file found, no loader settings will be active
+2025-11-03T22:51:40.664968Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.664979Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for implicit layer manifest files
+2025-11-03T22:51:40.664986Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.664992Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.664998Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665005Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665011Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665016Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665022Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665029Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665035Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665042Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665049Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665055Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665063Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665068Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665076Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665082Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665089Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665095Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.665101Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665121Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found the following files:
+2025-11-03T22:51:40.665128Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665134Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_i386.json
+2025-11-03T22:51:40.665143Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665148Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_x86_64.json
+2025-11-03T22:51:40.665155Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665162Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_i386.json
+2025-11-03T22:51:40.665169Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665174Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_x86_64.json
+2025-11-03T22:51:40.665183Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665188Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json
+2025-11-03T22:51:40.665196Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665202Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.x86_64.json
+2025-11-03T22:51:40.665210Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665216Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/MangoHud.x86_64.json
+2025-11-03T22:51:40.665224Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665230Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/MangoHud.x86.json
+2025-11-03T22:51:40.665237Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665247Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_i386.json (file version 1.0.0)
+2025-11-03T22:51:40.665256Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665268Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.665277Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665288Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_i386.json (file version 1.0.0)
+2025-11-03T22:51:40.665298Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665309Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.665319Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665330Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json (file version 1.0.0)
+2025-11-03T22:51:40.665339Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665349Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.665359Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665369Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/MangoHud.x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.665378Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665388Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/MangoHud.x86.json (file version 1.0.0)
+2025-11-03T22:51:40.665397Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665406Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for explicit layer manifest files
+2025-11-03T22:51:40.665413Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665419Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.665426Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665432Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665439Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665445Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665452Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665458Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665465Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665471Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665479Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665486Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665494Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665500Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665508Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665514Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665522Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665527Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.665535Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665548Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found no files
+2025-11-03T22:51:40.665556Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665563Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for driver manifest files
+2025-11-03T22:51:40.665571Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665576Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.665583Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665589Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/icd.d
+2025-11-03T22:51:40.665596Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665602Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/icd.d
+2025-11-03T22:51:40.665609Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665614Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/icd.d
+2025-11-03T22:51:40.665621Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665626Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/icd.d
+2025-11-03T22:51:40.665634Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665644Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/icd.d
+2025-11-03T22:51:40.665656Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665664Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/icd.d
+2025-11-03T22:51:40.665672Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665678Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/icd.d
+2025-11-03T22:51:40.665685Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665691Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d
+2025-11-03T22:51:40.665698Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665722Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found the following files:
+2025-11-03T22:51:40.665729Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665735Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/asahi_icd.x86_64.json
+2025-11-03T22:51:40.665742Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665748Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/broadcom_icd.x86_64.json
+2025-11-03T22:51:40.665756Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665762Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/dzn_icd.x86_64.json
+2025-11-03T22:51:40.665769Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665775Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/freedreno_icd.x86_64.json
+2025-11-03T22:51:40.665783Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665789Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_hasvk_icd.x86_64.json
+2025-11-03T22:51:40.665797Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665802Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_icd.x86_64.json
+2025-11-03T22:51:40.665810Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665816Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+2025-11-03T22:51:40.665824Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665829Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/nouveau_icd.x86_64.json
+2025-11-03T22:51:40.665837Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665843Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/panfrost_icd.x86_64.json
+2025-11-03T22:51:40.665851Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665857Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/powervr_mesa_icd.x86_64.json
+2025-11-03T22:51:40.665863Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665870Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/radeon_icd.x86_64.json
+2025-11-03T22:51:40.665877Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665884Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/virtio_icd.x86_64.json
+2025-11-03T22:51:40.665890Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665897Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/asahi_icd.i686.json
+2025-11-03T22:51:40.665904Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665910Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/broadcom_icd.i686.json
+2025-11-03T22:51:40.665920Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665930Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/dzn_icd.i686.json
+2025-11-03T22:51:40.665938Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665943Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/freedreno_icd.i686.json
+2025-11-03T22:51:40.665951Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665957Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_hasvk_icd.i686.json
+2025-11-03T22:51:40.665964Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665970Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_icd.i686.json
+2025-11-03T22:51:40.665977Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665984Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/lvp_icd.i686.json
+2025-11-03T22:51:40.665990Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.665996Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/nouveau_icd.i686.json
+2025-11-03T22:51:40.666003Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666010Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/panfrost_icd.i686.json
+2025-11-03T22:51:40.666016Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666023Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/powervr_mesa_icd.i686.json
+2025-11-03T22:51:40.666030Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666036Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/radeon_icd.i686.json
+2025-11-03T22:51:40.666043Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666050Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/virtio_icd.i686.json
+2025-11-03T22:51:40.666056Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666066Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/asahi_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666075Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666085Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/broadcom_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666094Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666104Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/dzn_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666112Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666121Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/freedreno_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666129Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666139Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_hasvk_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666147Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666156Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666165Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666175Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/lvp_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666184Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666192Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/nouveau_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666201Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666211Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/panfrost_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666220Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666230Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/powervr_mesa_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666239Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666248Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/radeon_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666257Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666266Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/virtio_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.666275Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666284Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/asahi_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666292Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666298Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666307Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666316Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/broadcom_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666325Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666331Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666340Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666348Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/dzn_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666357Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666362Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666372Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666381Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/freedreno_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666390Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666397Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666406Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666415Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_hasvk_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666423Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666429Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666438Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666448Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666456Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666462Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666472Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666481Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/lvp_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666489Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666496Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666506Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666515Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/nouveau_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666523Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666530Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666539Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666548Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/panfrost_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666557Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666563Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666573Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666582Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/powervr_mesa_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666590Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666597Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666606Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666615Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/radeon_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666623Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666630Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666639Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666648Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/virtio_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.666657Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666663Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.666672Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666774Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Insert instance layer "VK_LAYER_MESA_device_select" (libVkLayer_MESA_device_select.so)
+2025-11-03T22:51:40.666785Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666792Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	vkCreateInstance layer callstack setup to:
+2025-11-03T22:51:40.666800Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666805Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Application>
+2025-11-03T22:51:40.666812Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666818Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.666824Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666830Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Loader>
+2025-11-03T22:51:40.666836Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666842Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.666847Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666854Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   VK_LAYER_MESA_device_select
+2025-11-03T22:51:40.666860Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666867Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Type: Implicit
+2025-11-03T22:51:40.666872Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666879Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Enabled By: Implicit Layer
+2025-11-03T22:51:40.666885Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666892Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	               Disable Env Var:  NODEVICE_SELECT
+2025-11-03T22:51:40.666899Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666905Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Manifest: /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json
+2025-11-03T22:51:40.666913Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666924Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Library:  libVkLayer_MESA_device_select.so
+2025-11-03T22:51:40.666931Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666937Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.666944Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.666950Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Drivers>
+2025-11-03T22:51:40.666956Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.667477Z  WARN wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	terminator_CreateInstance: Received return code -3 from call to vkCreateInstance in ICD /usr/lib64/libvulkan_dzn.so. Skipping this driver.
+2025-11-03T22:51:40.667494Z  WARN wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.670582Z  INFO wgpu_hal::vulkan::instance: Enabling debug utils
+2025-11-03T22:51:40.672461Z  INFO wgpu_hal::gles::egl: Using Wayland platform
+2025-11-03T22:51:40.682085Z  WARN wgpu_hal::gles::egl: Re-initializing Gles context due to Wayland window
+2025-11-03T22:51:40.691564Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.691614Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691628Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.691637Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691662Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.691675Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691698Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.691709Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691736Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.691747Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691758Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.691768Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691779Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.691789Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691800Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.691812Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691821Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.691833Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691848Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.691859Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691868Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.691878Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691893Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.691904Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691921Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.691931Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691946Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.691956Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691965Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.691975Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.691985Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.691996Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692005Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.692017Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692026Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.692038Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692386Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.692404Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692413Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.692423Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692440Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.692450Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692463Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.692473Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692487Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.692496Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692505Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.692514Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692524Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.692533Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692542Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.692553Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692562Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.692571Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692582Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.692591Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692599Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.692609Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692622Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.692632Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692644Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.692653Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692666Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.692675Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692684Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.692693Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692702Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.692712Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692720Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.692731Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692739Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.692749Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.692959Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_virtio.so due to not having any physical devices
+2025-11-03T22:51:40.692974Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693032Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_powervr_mesa.so due to not having any physical devices
+2025-11-03T22:51:40.693044Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693124Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_panfrost.so due to not having any physical devices
+2025-11-03T22:51:40.693136Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693197Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_nouveau.so due to not having any physical devices
+2025-11-03T22:51:40.693208Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693266Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_intel.so due to not having any physical devices
+2025-11-03T22:51:40.693277Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693337Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_intel_hasvk.so due to not having any physical devices
+2025-11-03T22:51:40.693349Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693400Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_freedreno.so due to not having any physical devices
+2025-11-03T22:51:40.693412Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693471Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_broadcom.so due to not having any physical devices
+2025-11-03T22:51:40.693483Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.693529Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_asahi.so due to not having any physical devices
+2025-11-03T22:51:40.693540Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695813Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Failed to find vkGetDeviceProcAddr in layer "libVkLayer_MESA_device_select.so"
+2025-11-03T22:51:40.695845Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695858Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	vkCreateDevice layer callstack setup to:
+2025-11-03T22:51:40.695868Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695876Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Application>
+2025-11-03T22:51:40.695886Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695895Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.695903Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695912Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Loader>
+2025-11-03T22:51:40.695924Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695974Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.695987Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.695995Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Device>
+2025-11-03T22:51:40.696003Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.696082Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	       Using "AMD Radeon RX 6900 XT (RADV NAVI21)" with driver: "/usr/lib64/libvulkan_radeon.so"
+2025-11-03T22:51:40.696092Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d013dfbea0, name: ?)
+2025-11-03T22:51:40.701543Z  INFO mrtengine::system::register: Initializing renderer
+2025-11-03T22:51:40.706591Z  WARN wgpu_hal::vulkan::instance: Unable to find extension: VK_EXT_physical_device_drm
+2025-11-03T22:51:40.706827Z  WARN wgpu_hal::vulkan::instance: InstanceFlags::VALIDATION requested, but unable to find layer: VK_LAYER_KHRONOS_validation
+2025-11-03T22:51:40.706850Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	No valid vk_loader_settings.json file found, no loader settings will be active
+2025-11-03T22:51:40.706866Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706876Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for implicit layer manifest files
+2025-11-03T22:51:40.706884Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706889Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.706895Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706902Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706908Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706915Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706929Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706935Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706941Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706948Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706954Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706961Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706968Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706974Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706981Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.706988Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.706994Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707001Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d
+2025-11-03T22:51:40.707007Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707027Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found the following files:
+2025-11-03T22:51:40.707034Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707039Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_i386.json
+2025-11-03T22:51:40.707047Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707052Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_x86_64.json
+2025-11-03T22:51:40.707059Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707064Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_i386.json
+2025-11-03T22:51:40.707071Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707077Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_x86_64.json
+2025-11-03T22:51:40.707084Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707090Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json
+2025-11-03T22:51:40.707096Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707102Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.x86_64.json
+2025-11-03T22:51:40.707109Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707115Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/MangoHud.x86_64.json
+2025-11-03T22:51:40.707121Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707127Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/implicit_layer.d/MangoHud.x86.json
+2025-11-03T22:51:40.707134Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707144Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_i386.json (file version 1.0.0)
+2025-11-03T22:51:40.707153Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707164Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamoverlay_x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.707173Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707184Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_i386.json (file version 1.0.0)
+2025-11-03T22:51:40.707193Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707204Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /home/mita/.local/share/vulkan/implicit_layer.d/steamfossilize_x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.707213Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707223Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json (file version 1.0.0)
+2025-11-03T22:51:40.707232Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707242Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.707251Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707261Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/MangoHud.x86_64.json (file version 1.0.0)
+2025-11-03T22:51:40.707270Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707280Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found manifest file /usr/share/vulkan/implicit_layer.d/MangoHud.x86.json (file version 1.0.0)
+2025-11-03T22:51:40.707289Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707298Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for explicit layer manifest files
+2025-11-03T22:51:40.707306Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707311Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.707317Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707322Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707328Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707335Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707341Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707347Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707354Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707359Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707367Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707372Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707380Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707386Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707393Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707399Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707406Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707412Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/explicit_layer.d
+2025-11-03T22:51:40.707419Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707432Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found no files
+2025-11-03T22:51:40.707439Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707446Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Searching for driver manifest files
+2025-11-03T22:51:40.707454Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707459Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   In following locations:
+2025-11-03T22:51:40.707467Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707472Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.config/vulkan/icd.d
+2025-11-03T22:51:40.707478Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707485Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/xdg/vulkan/icd.d
+2025-11-03T22:51:40.707491Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707497Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /etc/vulkan/icd.d
+2025-11-03T22:51:40.707503Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707509Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/vulkan/icd.d
+2025-11-03T22:51:40.707515Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707522Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /home/mita/.local/share/flatpak/exports/share/vulkan/icd.d
+2025-11-03T22:51:40.707529Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707535Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /var/lib/flatpak/exports/share/vulkan/icd.d
+2025-11-03T22:51:40.707542Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707548Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/local/share/vulkan/icd.d
+2025-11-03T22:51:40.707554Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707561Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d
+2025-11-03T22:51:40.707567Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707593Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   Found the following files:
+2025-11-03T22:51:40.707600Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707605Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/asahi_icd.x86_64.json
+2025-11-03T22:51:40.707612Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707619Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/broadcom_icd.x86_64.json
+2025-11-03T22:51:40.707627Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707632Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/dzn_icd.x86_64.json
+2025-11-03T22:51:40.707639Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707645Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/freedreno_icd.x86_64.json
+2025-11-03T22:51:40.707653Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707658Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_hasvk_icd.x86_64.json
+2025-11-03T22:51:40.707666Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707672Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_icd.x86_64.json
+2025-11-03T22:51:40.707679Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707685Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+2025-11-03T22:51:40.707691Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707697Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/nouveau_icd.x86_64.json
+2025-11-03T22:51:40.707704Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707710Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/panfrost_icd.x86_64.json
+2025-11-03T22:51:40.707717Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707723Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/powervr_mesa_icd.x86_64.json
+2025-11-03T22:51:40.707730Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707737Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/radeon_icd.x86_64.json
+2025-11-03T22:51:40.707744Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707750Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/virtio_icd.x86_64.json
+2025-11-03T22:51:40.707757Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707763Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/asahi_icd.i686.json
+2025-11-03T22:51:40.707770Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707776Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/broadcom_icd.i686.json
+2025-11-03T22:51:40.707783Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707789Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/dzn_icd.i686.json
+2025-11-03T22:51:40.707797Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707802Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/freedreno_icd.i686.json
+2025-11-03T22:51:40.707810Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707815Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_hasvk_icd.i686.json
+2025-11-03T22:51:40.707823Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707829Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/intel_icd.i686.json
+2025-11-03T22:51:40.707836Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707842Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/lvp_icd.i686.json
+2025-11-03T22:51:40.707850Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707855Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/nouveau_icd.i686.json
+2025-11-03T22:51:40.707863Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707868Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/panfrost_icd.i686.json
+2025-11-03T22:51:40.707876Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707881Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/powervr_mesa_icd.i686.json
+2025-11-03T22:51:40.707889Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707894Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/radeon_icd.i686.json
+2025-11-03T22:51:40.707902Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707907Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	      /usr/share/vulkan/icd.d/virtio_icd.i686.json
+2025-11-03T22:51:40.707915Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.707923Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/asahi_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.707934Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708128Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/broadcom_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708142Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708281Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/dzn_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708291Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708302Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/freedreno_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708311Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708641Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_hasvk_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708651Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708801Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708810Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708977Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/lvp_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.708987Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.708998Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/nouveau_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.709006Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709198Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/panfrost_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.709208Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709376Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/powervr_mesa_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.709387Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709647Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/radeon_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.709657Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709668Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/virtio_icd.x86_64.json, version 1.0.1
+2025-11-03T22:51:40.709676Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709760Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/asahi_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709769Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709775Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709785Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709794Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/broadcom_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709802Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709809Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709818Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709826Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/dzn_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709835Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709841Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709850Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709859Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/freedreno_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709867Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709873Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709882Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709891Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_hasvk_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709900Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709907Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709916Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709928Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/intel_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709936Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709944Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709953Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709962Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/lvp_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.709970Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709976Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.709986Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.709995Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/nouveau_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.710003Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710010Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.710019Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710028Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/panfrost_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.710036Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710043Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.710053Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710062Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/powervr_mesa_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.710070Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710077Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.710087Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710096Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/radeon_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.710104Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710111Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.710120Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710128Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Found ICD manifest file /usr/share/vulkan/icd.d/virtio_icd.i686.json, version 1.0.1
+2025-11-03T22:51:40.710136Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710142Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	loader_parse_icd_manifest: Driver library architecture doesn't match the current running architecture, skipping this driver
+2025-11-03T22:51:40.710151Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710215Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Insert instance layer "VK_LAYER_MESA_device_select" (libVkLayer_MESA_device_select.so)
+2025-11-03T22:51:40.710223Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710229Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	vkCreateInstance layer callstack setup to:
+2025-11-03T22:51:40.710237Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710242Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Application>
+2025-11-03T22:51:40.710248Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710254Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.710260Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710266Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Loader>
+2025-11-03T22:51:40.710272Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710278Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.710284Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710290Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   VK_LAYER_MESA_device_select
+2025-11-03T22:51:40.710296Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710303Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Type: Implicit
+2025-11-03T22:51:40.710308Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710315Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Enabled By: Implicit Layer
+2025-11-03T22:51:40.710321Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710328Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	               Disable Env Var:  NODEVICE_SELECT
+2025-11-03T22:51:40.710335Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710341Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Manifest: /usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json
+2025-11-03T22:51:40.710349Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710355Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           Library:  libVkLayer_MESA_device_select.so
+2025-11-03T22:51:40.710362Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710368Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.710375Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710382Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Drivers>
+2025-11-03T22:51:40.710391Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.710893Z  WARN wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	terminator_CreateInstance: Received return code -3 from call to vkCreateInstance in ICD /usr/lib64/libvulkan_dzn.so. Skipping this driver.
+2025-11-03T22:51:40.710907Z  WARN wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.713344Z  INFO wgpu_hal::vulkan::instance: Enabling debug utils
+2025-11-03T22:51:40.713811Z  INFO wgpu_hal::gles::egl: Using Wayland platform
+2025-11-03T22:51:40.718302Z  WARN wgpu_hal::gles::egl: Re-initializing Gles context due to Wayland window
+2025-11-03T22:51:40.721586Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.721616Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721625Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.721632Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721645Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.721654Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721665Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.721673Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721687Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.721695Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721702Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.721708Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721714Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.721721Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721726Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.721734Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721741Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.721747Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721758Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.721766Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721772Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.721778Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721787Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.721795Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721804Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.721811Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721819Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.721826Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721832Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.721838Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721844Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.721852Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721857Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.721865Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.721871Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.721878Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722130Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.722140Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722146Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.722152Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722162Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.722170Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722178Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.722185Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722194Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.722201Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722207Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.722214Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722219Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.722226Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722232Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.722240Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722245Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.722252Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722259Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	linux_read_sorted_physical_devices:
+2025-11-03T22:51:40.722266Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722271Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Original order:
+2025-11-03T22:51:40.722278Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722286Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)
+2025-11-03T22:51:40.722294Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722302Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Radeon RX 6900 XT (RADV NAVI21)
+2025-11-03T22:51:40.722309Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722317Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)
+2025-11-03T22:51:40.722324Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722329Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     Sorted order:
+2025-11-03T22:51:40.722335Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722342Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [0] AMD Radeon RX 6900 XT (RADV NAVI21)  
+2025-11-03T22:51:40.722348Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722355Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [1] AMD Ryzen 9 9900X 12-Core Processor (RADV RAPHAEL_MENDOCINO)  
+2025-11-03T22:51:40.722362Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722369Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	           [2] llvmpipe (LLVM 21.1.2, 256 bits)  
+2025-11-03T22:51:40.722375Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722564Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_virtio.so due to not having any physical devices
+2025-11-03T22:51:40.722574Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722622Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_powervr_mesa.so due to not having any physical devices
+2025-11-03T22:51:40.722631Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722696Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_panfrost.so due to not having any physical devices
+2025-11-03T22:51:40.722705Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722754Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_nouveau.so due to not having any physical devices
+2025-11-03T22:51:40.722763Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722808Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_intel.so due to not having any physical devices
+2025-11-03T22:51:40.722817Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722863Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_intel_hasvk.so due to not having any physical devices
+2025-11-03T22:51:40.722871Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722910Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_freedreno.so due to not having any physical devices
+2025-11-03T22:51:40.722919Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.722968Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_broadcom.so due to not having any physical devices
+2025-11-03T22:51:40.722976Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.723009Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Removing driver /usr/lib64/libvulkan_asahi.so due to not having any physical devices
+2025-11-03T22:51:40.723018Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725514Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	Failed to find vkGetDeviceProcAddr in layer "libVkLayer_MESA_device_select.so"
+2025-11-03T22:51:40.725542Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725551Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	vkCreateDevice layer callstack setup to:
+2025-11-03T22:51:40.725559Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725564Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Application>
+2025-11-03T22:51:40.725570Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725576Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.725581Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725588Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Loader>
+2025-11-03T22:51:40.725593Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725600Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	     ||
+2025-11-03T22:51:40.725605Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725611Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	   <Device>
+2025-11-03T22:51:40.725616Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:40.725676Z  INFO wgpu_hal::vulkan::instance: GENERAL [Loader Message (0x0)]
+	       Using "AMD Radeon RX 6900 XT (RADV NAVI21)" with driver: "/usr/lib64/libvulkan_radeon.so"
+2025-11-03T22:51:40.725684Z  INFO wgpu_hal::vulkan::instance: 	objects: (type: INSTANCE, hndl: 0x55d01406a450, name: ?)
+2025-11-03T22:51:41.397349Z  INFO mrtengine: Close requested, exiting...
+2025-11-03T22:51:41.399551Z  INFO mrtengine: Exiting application
